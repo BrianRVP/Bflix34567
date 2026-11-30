@@ -61,6 +61,9 @@ https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/ok.ru
 https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/4K
 #EXTINF:-1 tvg-logo="",PELIS
 https://raw.githubusercontent.com/santiagoalanezrocha55-ai/Lista-pelis-m3u/refs/heads/main/Peliculas
+#EXTINF:-1 tvg-logo="",PELIS 2
+https://raw.githubusercontent.com/nestor223/pelisnuevas_m3u/refs/heads/main/pelisnuevas_m3u
+
 #EXTINF:-1 tvg-logo="",pluto tv
 https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_ar.m3u
 
