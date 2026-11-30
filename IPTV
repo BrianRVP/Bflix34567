@@ -32,7 +32,8 @@ https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/argentina.m3u
 #EXTINF:-1 tvg-logo="",runtime/extreme
 https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/runtime%20y%20extreme
 
-
+#EXTINF:-1 tvg-logo="",tv pre 1
+https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/TV
 #EXTINF:-1 tvg-logo="",tv premium 1
 https://raw.githubusercontent.com/hansoljun0/t-v/83959ece31ccaab4eb6059f13e872271114ec30a/TELE.m3u
 #EXTINF:-1 tvg-logo="",tv premium 2
