@@ -46,8 +46,7 @@ https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/04%20futbol
 
 #EXTINF:-1 tvg-logo="",futbol otro idioma
 https://raw.githubusercontent.com/pk0979/m3u-live/refs/heads/main/all.m3u
-#EXTINF:-1 tvg-logo="",deporte del mundo
-https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/deporte%20la%20mejor.txt
+
 #EXTINF:-1 tvg-logo="",deportes prueba 
 https://iptv-org.github.io/iptv/categories/sports.m3u
 
