@@ -1,7 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="",prueba
-https://raw.githubusercontent.com/nestor223/pelisnuevas_m3u/refs/heads/main/pelisnuevas_m3u
 #EXTINF:-1 tvg-logo="",eventos horario mexico 
 https://api.wdtv.app/v/libre/M2YbB3dBnKNP.m3u
 #EXTINF:-1 tvg-logo="",lista
