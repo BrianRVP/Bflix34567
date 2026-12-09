@@ -2,8 +2,7 @@
 
 
 
-#EXTINF:-1 tvg-logo="",Passion Wii Streaming
-https://listas-iptv-wii.github.io/dango/passionwii.m3u
+#EXTINF:-1 tvg-logo="",
 #EXTINF:-1 tvg-logo="",eventos horario mexico 
 https://api.wdtv.app/v/libre/M2YbB3dBnKNP.m3u
 #EXTINF:-1 tvg-logo="",lista
