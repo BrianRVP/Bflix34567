@@ -2,8 +2,7 @@
 
 
 
-#EXTINF:-1 tvg-logo="",prue
-https://live05.miekgo.app/live/78905744.m3u8
+
 #EXTINF:-1 tvg-logo="",eventos horario mexico 
 https://api.wdtv.app/v/libre/M2YbB3dBnKNP.m3u
 #EXTINF:-1 tvg-logo="",lista
