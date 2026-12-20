@@ -1,6 +1,7 @@
 #EXTM3U
 
-
+#EXTINF:-1 tvg-logo="",despedida TEVEZ
+https://bufaloweb.com/lb0/av1_expin/index.m3u8
 #EXTINF:-1 tvg-logo="",navidad
 https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/NAVIDAD
 #EXTINF:-1 tvg-logo="",eventos horario mexico 
