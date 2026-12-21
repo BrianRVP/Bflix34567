@@ -4,8 +4,11 @@
 https://s2.bufaloweb.com/av1_expin/index.m3u8
 #EXTINF:-1 tvg-logo="",tevez op2
 https://bufaloweb.com/lb0/av1_expin/index.m3u8
-#EXTINF:-1 tvg-logo="",tevez op2
+#EXTINF:-1 tvg-logo="",tevez op3
 https://s3.bufaloweb.com/av1_expin/index.m3u8
+#EXTINF:-1 tvg-logo="",tevez op4
+https://s4.bufaloweb.com/av1_expin/index.m3u8
+
 #EXTINF:-1 tvg-logo="",navidad
 https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/NAVIDAD
 #EXTINF:-1 tvg-logo="",eventos horario mexico 
