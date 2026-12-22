@@ -2,7 +2,8 @@
 
 #EXTINF:-1 tvg-logo="",tv
 https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
-
+#EXTINF:-1 tvg-logo="",neotv
+https://raw.githubusercontent.com/tokio14-dot/listas/refs/heads/main/lista.m3u
 #EXTINF:-1 tvg-logo="",navidad
 https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/NAVIDAD
 #EXTINF:-1 tvg-logo="",eventos horario mexico 
