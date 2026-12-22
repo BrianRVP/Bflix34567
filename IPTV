@@ -22,8 +22,22 @@ https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/magma%202
 https://spinoff.link/coleccion/lista.m3u
 
 
+
+
 #EXTINF:-1 tvg-logo="",MARATON SERIES
 https://raw.githubusercontent.com/tokio14-dot/prrr/refs/heads/main/marat%C3%B3n%20series
+
+
+AndresCarvajal04
+#EXTINF:-1 tvg-logo="",principal
+https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/roku_espanol.m3u
+#EXTINF:-1 tvg-logo="",super lista
+https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/super_lista.m3u
+#EXTINF:-1 tvg-logo="",flash latino 
+https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/fast_latino.m3u
+#EXTINF:-1 tvg-logo="",deportes
+https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/nba_deportes.m3u
+---------------------------
 
 
 #EXTINF:-1 tvg-logo="", mundo 🌎 
